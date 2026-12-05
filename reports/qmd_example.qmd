@@ -28,7 +28,7 @@ Horse population data were sourced from the [Government of Canada's Open Data we
 
 # Methods
 
-The R programming language (R Core Team, 2019) and the following R packages were used to perform the analysis: knitr (Xie 2014), tidyverse (Wickham 2017), and Quarto (Allaire et al 2022). *Note: this report is adapted from Timbers (2020).*
+The R programming language [@R] and the following R packages were used to perform the analysis: knitr[@knitr], tidyverse[@tidyverse], and Quarto[@Allaire_Quarto_2022]. *Note: this report is adapted from [@ttimbers-horses].*
 
 # Results
 
@@ -53,7 +53,7 @@ $$s = \sqrt{\frac{\sum_{i=1}^N (x_i - \overline{x})^2}{N-1} }$$
 
 Additionally, note that in @tbl-horse-sd we consider the sample standard deviation of the number of horses during the same time span as @fig-horse-pop.
 
-![Horse populations for the province with the largest standard deviation](../results/horse_pop_plot_largest_sd.png){#fig-horse-prov width="80%"}
+![Horse populations for the province with the largest standard deviation](../results/horse_pop_plot_largest_sd.png){#fig-horse-prov width="70%"}
 
 In @fig-horse-prov we zoom in and look at the province of Saskatchewan, which had the largest spread of values in terms of standard deviation.
 
